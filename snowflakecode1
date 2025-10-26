@@ -1,0 +1,11 @@
+With jaffle_shop_src as
+(
+
+), jaffle_shop_target as 
+(
+
+)
+Select * from jaffle_shop_src a
+inner join jaffle_shop_target b
+on a.Id=b.Id
+Order By 1,2,3;
